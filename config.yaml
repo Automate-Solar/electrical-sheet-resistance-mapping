@@ -1,0 +1,41 @@
+# ==========================================
+# Electrical Sheet Resistance Mapping
+# ==========================================
+
+# Input / Output
+input_file: "raw-data/03122026_5min.dat"
+output_file: null
+
+# Coordinate transformation
+rotation_angle: 0
+
+# Options: none, x, y, both
+# x    = mirror about X-axis (invert Y)
+# y    = mirror about Y-axis (invert X)
+# both = mirror about both axes
+mirror_axis: x
+
+# Sample properties
+sample_diameter_mm: 50.8
+insulator_limit: 10000000
+
+# Scale bar
+scale_length_mm: 5
+
+# Data processing
+log_scale: true
+grid_size: 300
+
+# Options: linear, nearest, cubic
+interpolation: "linear"
+
+# Visualization
+colormap: "viridis"
+show_measurement_points: true
+figure_size: [9, 9]
+
+plot_title: "Sheet Resistance Map"
+colorbar_label: "Sheet resistance (Ω/□)"
+
+# Output quality
+output_dpi: 300
